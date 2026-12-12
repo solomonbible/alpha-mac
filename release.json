@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "made": "2026-12-12T17:33:11.996Z",
+ "slots": [
+  "/OTdp5vK77jRDRN6BLmqWA2kYtECtey+sSgXX+X5PHwrcALLYD0S3A0e+sEgu4LSI5DaaW6latGXEgrf",
+  "0qvGq/6vmkjud2wkKaD8I0LzQPys2y9b8kUHrUWHTeHGONHbtr72S1QtOg7LnAD5Jd6IShKf2s4Wa9JI",
+  "57vfO3krQ5i5HaBWUW+sXkg0WX5ih3GHIDOosjKFgfA+zGkLFVJFLqUd6unz3X0fb+Iqa7bL93O9aZ8G",
+  "5MqJwWseHH+I9LeWl3D5FaszaKIJ1qwU5jriTjWJb/801hafE7gvjUgMXsdF81zf1oGTWX+PaVhstB7Q",
+  "5x0FPndOPfGu+hvCEm30tyekqBwJt2yDqIrj1XK2Ivsb5e5PccTfPd+iu7Z7bJIsP7RZQQOPR8jqLlNp",
+  "6YQlf2iJHZJOHxAkGOl+PYg/RlhV5zUufeouAH0UU3Xz4yXr6bHydkkDfIceJW6GF569BBt4jbSqSEgk",
+  "AAYJBsqM37ZJ81AGfCGUUSyqKGn0PR5/u0UNXWGgNAc1zfCQYNHhrvbJ5mXY8KtYRnqEZN9rhkgIVhv4",
+  "AEVbE+WudAXo7A8hfVLjfZiP/jzF+tVxue9LuwapaVzRstryk5qhSyQxVHWG9on0STjpLncXu8NUiHGa",
+  "ETeG6q0sR5ci7jl+aOMQM9OV2nz1g0yK/mX3z1jSrHQ7oZDoARSc0F/jxv8GBvbQrIJXQ+jpQEjR3Wdc",
+  "JcHc5PzM7zpk20b/MbpNWNPUqopIdJRkfHul7mqeapsmkgqSIJVgd6XLwLj2AINBBP/j0zjjYbsdgoyG",
+  "JzPGYk+zUW8XjTf8Mk0ZrxKUC0LDqh+J80DFDxnx3YmEqXiDU2hirRlg6v41GKzY0HhIycsvUvjl1afz",
+  "K0yi/tFHG/msIEtKK6zeeGoJ5Qex5g2fSBrFXUhN5ygDlw1Rla7IWaeleEBRgt5ON4+2TBK6XuDqUMIH",
+  "N5ECvmIKdszOvQaOng3aUqQXlluzAJaMcdwhWyOz69bq7Jt5ip+KCzZhKstZYGr41pPfDx2E0EoRMDn2",
+  "N9NoXKo/uFgbo9lm3+Na43WtpsorIBhe8f7O+L9BRI4N+tpCvsKnyq223oYlvEpG14kJqLnTBfWU701L",
+  "QVpxTvn1YuTn+fOG8f9OK9e7gXc7EQyVbkM0lYqauJ6F7H8Kgn9QAP3NNOg09TSbYrEBEQ3NAdpT535m",
+  "WQ8WSorJCsQpGTaCG9GG1jKgSAsmIKZUaqt+zPwqVJhAacoH9svi58mjleDcouiZHNACDFDxZDJUBa1R",
+  "YnkKGnCbKM7tC2YDHApIutTTNCWYcEqM1THGr0/Z16GZq4pDd8lCN0W3FJhPoAnVJUGBVX58k1IZFVkX",
+  "aB+xY45KdB5H9wPswn8H2HwYBrVb4glRzZVU+DuLll7gzGe5DrWAPEiBWwQI1EgGKOI4u/yhnCuivnEx",
+  "mfEkpPw+0/fdOuGRE3LfvPtEPJ8ywBz4nTDt5Bkmshd3w4sjjKqLB4acHwrTl/VvKCIchYAJd2r73Doo",
+  "pMI44C4V/1xR68rCYsT+nhi5i1mVMT+SK1htrHVshuBKkJp/J9DfUu1PSrZhM4R8fPmyjM7r9WPftHJ3",
+  "q2AxpQ+AZQ5CGe1e5rsqnWPHWy+//EMlxhA6W1mwbGYXqsGZdln0a+mFw/pY0+ly2tFrVv5G7Om+frAj"
+ ],
+ "update": "rTukduh/cTMbZiLF7mMTnn22ODRXn5aH2V0LaZIrXcQjO97UgaI1TzRcFAqPA+Y8NP/Ze4KWpcHkNtgS",
+ "file": {
+  "os": "mac",
+  "name": "Solomon for Mac.zip",
+  "type": "application/zip",
+  "size": 577761412,
+  "chunk": 33554432,
+  "count": 18,
+  "dir": "f5b70d6307/",
+  "version": "2.3.3",
+  "min": "11.0",
+  "archs": [
+   "x86_64",
+   "arm64"
+  ]
+ },
+ "parts": {
+  "v": 1,
+  "files": 7150,
+  "stored": 496,
+  "bytes": 61917147
+ }
+}
